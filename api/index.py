@@ -1,8 +1,9 @@
+from fastapi import FastAPI
 import subprocess
-import sys
 
-def handler(request):
-    process = subprocess.Popen(
-        [sys.executable, "-m", "streamlit", "run", "app.py", "--server.port=8000", "--server.headless=true"]
-    )
-    return {"statusCode": 200, "body": "Streamlit app started"}
+app = FastAPI()
+
+@app.get("/")
+def run_streamlit():
+    subprocess.Popen(["streamlit", "run", "app.py", "--server.port=8501"])
+    return {"message": "Streamlit app running"}
