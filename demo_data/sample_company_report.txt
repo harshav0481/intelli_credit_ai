@@ -1,0 +1,6 @@
+Company: ABC Manufacturing Pvt Ltd
+Revenue: 25000000
+Profit: 3500000
+Debt: 10000000
+Assets: 40000000
+
